@@ -1,0 +1,155 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.header-container {
+	display: flex;
+	align-items: flex-start;
+}
+
+#title {
+	font-size: 48px;
+	font-weight: 700;
+	color: rgba(48, 203, 194, 1);
+	font-family: monospace;
+	margin-top: 54px;
+	margin-left: 52px;
+}
+
+nav {
+	margin-top: 66px;
+	margin-left: 60px;
+}
+
+ul {
+	display: flex;
+	list-style: none;
+}
+
+.news-item {
+	margin-left: 87px;
+}
+
+.contact-item {
+	margin-left: 81px;
+}
+
+.navigation {
+	font-weight: 700;
+	font-size: 24px;
+	color: rgba(141, 129, 255, 1);
+	text-decoration: none;
+}
+
+#active {
+	color: rgba(78, 111, 174, 1);
+}
+
+#cover {
+	display: block;
+	width: 1052px;
+	height: 462px;
+	margin-top: 184px;
+	margin-left: 194px;
+	margin-right: 194px;
+	object-fit: cover; 
+}
+
+.footer-socials {
+    display: flex;
+    align-items: flex-end;
+    margin-left: 104px;
+    margin-top: 559px;
+    margin-bottom: 179px;
+}
+
+#fb {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1px;
+}
+
+#line {
+    width: 2px;
+    height: 48px;
+    background-color: rgba(80, 18, 213, 1);
+    margin: 0 41px 1px 41px;
+    margin-bottom: -2px;
+}
+
+#yt {
+    width: 71px;
+    height: 49px;
+}
+
+.news-header {
+    display: flex;
+    align-items: center;
+    margin-left: 194px;
+    margin-top: 120px;
+    gap: 18px;
+}
+
+h3 {
+    color: rgba(78, 111, 174, 1);
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 27px;
+}
+
+.misamarti {
+    color: rgba(63, 65, 69, 1);
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 23px;
+}
+
+.telefoni {
+    color: rgba(63, 65, 69, 1);
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 23px;
+}
+
+.email {
+    color: rgba(63, 65, 69, 1);
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.dark {
+    color: rgba(126, 136, 152, 1);
+}
+
+.main-content {
+    margin-top: 93px;
+    margin-bottom: 93px;
+    position: relative;
+}
+
+.contact-container {
+    position: absolute;
+    left: 162px;
+    top: 0;
+}
+
+#map {
+    display: block;
+    width: 100%; 
+    max-width: 724px;
+    height: auto; 
+    
+    margin-left: 676px;
+    margin-right: 40px;
+    object-fit: contain; 
+}
+
+.footer-socials {
+    display: flex;
+    align-items: flex-end; 
+    margin-left: 104px;    
+    margin-top: 0; 
+    margin-bottom: 179px;  
+}

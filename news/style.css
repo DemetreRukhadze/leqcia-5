@@ -1,0 +1,147 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.header-container {
+	display: flex;
+	align-items: flex-start;
+}
+
+#title {
+	font-size: 48px;
+	font-weight: 700;
+	color: rgba(48, 203, 194, 1);
+	font-family: monospace;
+	margin-top: 54px;
+	margin-left: 52px;
+}
+
+nav {
+	margin-top: 66px;
+	margin-left: 60px;
+}
+
+ul {
+	display: flex;
+	list-style: none;
+}
+
+.news-item {
+	margin-left: 87px;
+}
+
+.contact-item {
+	margin-left: 81px;
+}
+
+.navigation {
+	font-weight: 700;
+	font-size: 24px;
+	color: rgba(141, 129, 255, 1);
+	text-decoration: none;
+}
+
+#active {
+	color: rgba(78, 111, 174, 1);
+}
+
+#cover {
+	display: block;
+	width: 1052px;
+	height: 462px;
+	margin-top: 184px;
+	margin-left: 194px;
+	margin-right: 194px;
+	object-fit: cover; 
+}
+
+#fb {
+	margin-left: 104px;
+	width: 50px;
+	height: 50px;
+	margin-bottom: 194px;
+}
+
+#line {
+	width: 2px;
+	height: 48px;
+	background-color: rgba(80, 18, 213, 1);
+	display: inline-block;
+	margin: 0 41px 194px 41px;
+}
+
+#yt {
+	width: 71px;
+	height: 49px;
+	margin-bottom: 193px;
+}
+
+.news-header {
+    display: flex;
+    align-items: center;
+    margin-left: 194px;
+    margin-top: 120px;
+    gap: 18px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 26px;
+    color: rgba(78, 111, 174, 1);
+}
+
+#line1 {
+    width: 2px;
+    height: 24px;
+    background-color: rgba(80, 18, 213, 1);
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 26px;
+    color: rgba(78, 111, 174, 1);
+}
+
+.parent {
+    display: flex !important;
+    margin-left: 194px;
+    margin-top: 26px;
+    gap: 52px;
+}
+
+.child {
+    width: 500px;
+    height: 192px;
+    background-color: #e7e7e7;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: flex-start;
+}
+
+.card-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 37px;
+}
+
+p {
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(126, 136, 152, 1);
+	margin-top: -9px;
+}
+
+h3 {
+	font-weight: 400;
+	font-size: 20px;
+	color: rgba(63, 65, 69, 1);
+	margin-bottom: 29px;
+}
