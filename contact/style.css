@@ -124,15 +124,17 @@ h3 {
 }
 
 .main-content {
-    margin-top: 93px;
-    margin-bottom: 93px;
-    position: relative;
+    background: rgba(231, 231, 231, 1);
+    width: 100%;
+    margin: 130px 0 334px 0;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
 }
 
 .contact-container {
-    position: absolute;
-    left: 162px;
-    top: 0;
+    margin-left: 50px; 
 }
 
 #map {
@@ -141,7 +143,7 @@ h3 {
     max-width: 724px;
     height: auto; 
     
-    margin-left: 676px;
+    margin-left: 20px;
     margin-right: 40px;
     object-fit: contain; 
 }
